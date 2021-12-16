@@ -26,3 +26,9 @@ Mediante el uso de las reuniones del equipo, conseguimos analizar el enunciado y
 > 10.  Acceder a la información personal de los ciudadanos para elaborar el plan de vacunación.
 > 11.  Restringir adecuadamente el acceso a la ejecución.
 > 12.  Realización de diversas estadísticas sobre el sistema tales como numero de enfermedades registradas , número de personas contagiadas…
+
+Antes de empezar a desarrollar nada también tomamos 4 supuestos en nuestro proyecto:
+* **Dependencia con la situación y el contexto social:** situación similar a la vivida en el pasado 2020, en los peores meses de la pandemia.
+* **Dependencia software entre distintos requisitos funcionales:** sin tener en cuenta dependencias software entre distintos requisitos funcionales, ya que, muchos de ellos se realizarán en las mismas iteraciones.
+* **Dependencia con el orden lógico o con el orden real/administrativo:** se sigue un orden más bien lógico, sin tener en cuenta aspectos administrativos/gubernamentales.
+* **Dependencia con las iteraciones del desarrollo:** como se comenta anteriormente, algunos de los requisitos funcionales se desarrollarán en las mismas iteraciones.
