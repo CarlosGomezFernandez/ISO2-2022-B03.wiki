@@ -1,1 +1,2 @@
-# Objetivos Princiaples
+# Objetivos Principales
+En la tercera reunión se consolidarán los conocimientos adquiridos en anteriores reuniones de las herramientas de gestión que serán empleadas por el equipo de desarrollo en el proyecto. Por otra parte se consensuará la arquitectura en la cual se desarrollará el proyecto. Además, realizaremos una primera aproximación en el análisis del enunciado del proyecto, en el que debatiremos los requisitos funcionales, los cuales podrán convertirse en un futuro en casos de uso, además de posibles extensiones de los mismos, otorgándoles un valor subjetivo, el cual permitirá al equipo de desarrollo ordenar dichos casos de uso, evitando la mayor cantidad de riesgo en el desarrollo.
