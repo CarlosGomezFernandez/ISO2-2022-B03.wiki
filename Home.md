@@ -14,18 +14,18 @@ Finalmente, se implemento gracias a Google Sites la respectiva página web.
 En esta fase comenzaremos con la producción del proyecto que vamos a desarrollar.
 ## PUD
 Mediante el uso de las reuniones del equipo, conseguimos analizar el enunciado y conseguir sacar los requisitos funcionales que eran necesarios desarrollar.
-> 1.   Detección temprana de los contagios.
-> 2.   Registrar estado de persona contagiada y establecer red de contacto.
-> 3.   Seguimiento de positivos en distintas enfermedades.
-> 4.   Mantener actualizado una base de datos con todas las enfermedades infecciosas.
-> 5.   Generación y ejecución de plan de vacunación.
-> 6.   Realizar calendario de vacunación.
-> 7.   Desarrollar campañas informativas preventivas.
-> 8.   Inventariar y catalogar de las campañas realizadas
-> 9.   El plan de vacunación debe cubrir pautas establecidas por la OMS.
-> 10.  Acceder a la información personal de los ciudadanos para elaborar el plan de vacunación.
-> 11.  Restringir adecuadamente el acceso a la ejecución.
-> 12.  Realización de diversas estadísticas sobre el sistema tales como numero de enfermedades registradas , número de personas contagiadas…
+1.   Detección temprana de los contagios.
+2.   Registrar estado de persona contagiada y establecer red de contacto.
+3.   Seguimiento de positivos en distintas enfermedades.
+4.   Mantener actualizado una base de datos con todas las enfermedades infecciosas.
+5.   Generación y ejecución de plan de vacunación.
+6.   Realizar calendario de vacunación.
+7.   Desarrollar campañas informativas preventivas.
+8.   Inventariar y catalogar de las campañas realizadas
+9.   El plan de vacunación debe cubrir pautas establecidas por la OMS.
+10.  Acceder a la información personal de los ciudadanos para elaborar el plan de vacunación.
+11.  Restringir adecuadamente el acceso a la ejecución.
+12.  Realización de diversas estadísticas sobre el sistema tales como numero de enfermedades registradas , número de personas contagiadas…
 
 Antes de empezar a desarrollar nada también tomamos 4 supuestos en nuestro proyecto:
 * **Dependencia con la situación y el contexto social:** situación similar a la vivida en el pasado 2020, en los peores meses de la pandemia.
