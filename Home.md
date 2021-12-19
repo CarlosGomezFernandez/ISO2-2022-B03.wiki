@@ -9,7 +9,7 @@ El grupo B-03 de la asignatura Ingeniería del software II, después de analizar
 
 A continuación, creamos un repositorio en Github, al cuál tienen acceso tanto los integrantes del grupo como el profesor de prácticas encargado del proyecto Ismael.
 
-Finalmente, se implemento gracias a Google Sites la respectiva página web.
+
 # FASE INICIAL: Especificación de Requisitos Usuario Simplificada
 En esta fase comenzaremos con la producción del proyecto que vamos a desarrollar.
 ## PUD
