@@ -7,7 +7,11 @@ Somos el grupo B03 y nos encargaremos de la práctica de ISO2-2022.
 ## Comienzo de la Empresa: C.CAM JJ Developers
 El grupo B-03 de la asignatura Ingeniería del software II, después de analizar el proyecto dado, creamos la empresa _C.CAM JJ Developers_, en esta empresa nos encargamos del desarrollo software.
 
-A continuación, creamos un repositorio en Github, al cuál tienen acceso tanto los integrantes del grupo como el profesor de prácticas encargado del proyecto Ismael.
+A continuación, el grupo B03 ha hecho uso de un repositorio anexo al principal, en el cuál se ha trabajado durante el cuatrimestre a modo de entorno de pre-producción.
+[Repositorio Anexo](https://github.com/jbaltasarfdz/Anexo.git)
+
+
+Finalmente, creamos un repositorio definitivo en Github, al cuál tienen acceso tanto los integrantes del grupo como el profesor de prácticas encargado del proyecto Ismael.
 
 
 # FASE INICIAL: Especificación de Requisitos Usuario Simplificada
@@ -59,6 +63,45 @@ Dentro del archivo de Planificación encontraremos el análisis del calendario y
 ***
 Para completar información puede analizar los documentos adjuntados en su respectiva carpeta: [Planificación](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/tree/main/Planificaci%C3%B3n)
 
+# FASE ELABORACIÓN: Proporciona la línea base del sistema
+## Iteración 1
+La iteración fue finalizada en el plazo estimado, pero debido a problema con las creaciones de ramas hubo que resubir dicha iteración en una fecha más avanzada, siendo aprobada la pull request por el coordinador del grupo en el commit [Pull Request Iteración 1](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/pull/14).
+
+Para mas información sobre la iteración 1 consulte el siguiente enlace:
+
+[Iteración 1](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/wiki/Iteraci%C3%B3n-1)
+
+## Iteración 2
+La iteración no fue finalizada en el plazo estimado, debido a problema con las creaciones de ramas hubo que subir dicha iteración en una fecha más avanzada, siendo aprobada la pull request por el coordinador del grupo en el commit [Pull Request Iteración 2](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/pull/15).
+
+Para mas información sobre la iteración 2 consulte el siguiente enlace:
+
+[Iteración 2](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/wiki/Iteraci%C3%B3n-2)
+
+## Iteración 3
+La iteración no fue finalizada en el plazo estimado, debido a problema con las creaciones de ramas hubo que subir dicha iteración en una fecha más avanzada, siendo aprobada la pull request por el coordinador del grupo en el commit [Pull Request Iteración 3](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/pull/16).
+
+Para mas información sobre la iteración 3 consulte el siguiente enlace:
+
+[Iteración 3](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/wiki/Iteraci%C3%B3n-3)
+
+## Iteración 4
+La iteración fue finalizada en el plazo estimado, siendo aprobada la pull request por el coordinador del grupo en el commit [Pull Request Iteración 4](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/pull/17).
+
+Para mas información sobre la iteración 4 consulte el siguiente enlace:
+
+[Iteración 4](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/wiki/Iteraci%C3%B3n-4)
+
+## Iteración 5
+La iteración fue finalizada en el plazo estimado, siendo aprobada la pull request por el coordinador del grupo en el commit [Pull Request Iteración 5](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/pull/18).
+
+Para mas información sobre la iteración 5 consulte el siguiente enlace:
+
+[Iteración 5](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/wiki/Iteraci%C3%B3n-5)
+
+## Iteración 6
+Esta iteración no implementa ningún requisito ni caso de uso. Corresponde con un tiempo acordado para posibles retrasos y problemas que puedan surgir durante la realización del proyecto.
+
 # FASE FINAL: Testing
 
 En esta fase desarrollamos toda la parte encarga de testing del proyecto. 
@@ -66,3 +109,5 @@ Para ello, se dividió el proyecto en tres partes. Estas están divididas confor
 * [Repositorio Primer Problema](https://github.com/camachojaime5/E1_Trabajo-Teorico-2_ISO-II.git) 
 * [Repositorio Segundo Problema](https://github.com/mfv1999/B3.ET.02.03-Segundo-Problema.git) 
 * [Repositorio Tercer Problema](https://github.com/CarlosGomezFernandez/B3.ET.02.03-Tercer-Problema.git) 
+
+# Conclusiones
