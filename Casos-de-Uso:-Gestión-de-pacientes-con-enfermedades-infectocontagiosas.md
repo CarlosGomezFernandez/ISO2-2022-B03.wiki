@@ -6,7 +6,23 @@ Para realizar el diagrama utilizamos la herramienta Visual Paradigm, con ella sa
 
 # Priorización Casos de Uso
 ## Prioridad Alta:
+* Modificar enfermedad
+* Añadir enfermedad
+* Modificar estado paciente
+* Registrar red contactos.
+* Generar plan de vacunación.
+* Generar calendario de vacunación.
+* Obtener pautas OMS.
+
+
+
 ## Prioridad Media:
+* Generar campaña informativa
+* Consultar campaña informativa
+* Autenticarse
+
+
 ## Prioridad baja:
+* Obtención de estadísticas
 
 # Iteraciones
