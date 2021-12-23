@@ -34,6 +34,31 @@ Antes de empezar a desarrollar nada también tomamos 4 supuestos en nuestro proy
 * **Dependencia con el orden lógico o con el orden real/administrativo:** se sigue un orden más bien lógico, sin tener en cuenta aspectos administrativos/gubernamentales.
 * **Dependencia con las iteraciones del desarrollo:** como se comenta anteriormente, algunos de los requisitos funcionales se desarrollarán en las mismas iteraciones.
 
+## Casos de uso:
+
+Al realizar el proyecto hemos realizado los siguientes casos de uso:
+1. Modificar enfermedad
+2. Añadir enfermedad
+3. Modificar estado paciente
+4. Registrar red contactos.
+5. Generar plan de vacunación.
+6. Generar calendario de vacunación.
+7. Obtener pautas OMS.
+8. Generar campaña informativa
+9. Consultar campaña informativa
+10. Autenticarse
+11. Obtención de estadísticas
+
+Para obtener más información puede acceder a: [Wiki Casos de Uso](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/wiki/Casos-de-Uso:-Gesti%C3%B3n-de-pacientes-con-enfermedades-infectocontagiosas)
+
+## Planificación
+Dentro del archivo de Planificación encontraremos el análisis del calendario y el número de horas que tardaremos en realizar el proyecto.
+
+[Planificación.xlsx](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/blob/4b5394f9fa903fdb42daf7168bd0b8aa180c4572/Planificaci%C3%B3n/Planificaci%C3%B3n.xlsx)
+
+***
+Para completar información puede analizar los documentos adjuntados en su respectiva carpeta: [Planificación](https://github.com/CarlosGomezFernandez/ISO2-2022-B03/tree/main/Planificaci%C3%B3n)
+
 # FASE FINAL: Testing
 
 En esta fase desarrollamos toda la parte encarga de testing del proyecto. 
