@@ -25,4 +25,3 @@ Para realizar el diagrama utilizamos la herramienta Visual Paradigm, con ella sa
 ## Prioridad baja:
 * Obtención de estadísticas
 
-# Iteraciones
