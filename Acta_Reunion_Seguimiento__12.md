@@ -1,4 +1,4 @@
-# Acta_Reunion_Seguimiento__12
+# Objetivos Principales
 En la duodécima reunión se añadirá en la wiki las valoraciones personales y la valoración global del proyecto 
 por parte de los desarrolladores, comunicando la finalización del mismo al cliente.
 
