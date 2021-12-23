@@ -14,6 +14,7 @@ A continuación, creamos un repositorio en Github, al cuál tienen acceso tanto 
 En esta fase comenzaremos con la producción del proyecto que vamos a desarrollar.
 ## PUD
 Mediante el uso de las reuniones del equipo, conseguimos analizar el enunciado y conseguir sacar los requisitos funcionales que eran necesarios desarrollar.
+
 > 1.   Detección temprana de los contagios.
 > 2.   Registrar estado de persona contagiada y establecer red de contacto.
 > 3.   Seguimiento de positivos en distintas enfermedades.
@@ -32,3 +33,9 @@ Antes de empezar a desarrollar nada también tomamos 4 supuestos en nuestro proy
 * **Dependencia software entre distintos requisitos funcionales:** sin tener en cuenta dependencias software entre distintos requisitos funcionales, ya que, muchos de ellos se realizarán en las mismas iteraciones.
 * **Dependencia con el orden lógico o con el orden real/administrativo:** se sigue un orden más bien lógico, sin tener en cuenta aspectos administrativos/gubernamentales.
 * **Dependencia con las iteraciones del desarrollo:** como se comenta anteriormente, algunos de los requisitos funcionales se desarrollarán en las mismas iteraciones.
+
+# FASE FINAL: Testing
+
+En esta fase desarrollamos toda la parte encarga de testing del proyecto. 
+Para ello, se dividió el proyecto en tres partes. Estas están divididas conforme los encargados de su desarrollo sean dos miembros del grupo, los cuales crearon sus respectivos repositorios donde llevar a cabo sus tareas.
+* [Repositorio Primer Problema](https://github.com/camachojaime5/E1_Trabajo-Teorico-2_ISO-II.git) 
