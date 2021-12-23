@@ -111,3 +111,8 @@ Para ello, se dividió el proyecto en tres partes. Estas están divididas confor
 * [Repositorio Tercer Problema](https://github.com/CarlosGomezFernandez/B3.ET.02.03-Tercer-Problema.git) 
 
 # Conclusiones
+
+En conclusión, la experiencia del trabajo en equipo con esta práctica ha sido muy gratificante ya que hemos sido capaces de adquirir nuevos conocimientos mediante el empleo de herramientas que no conocíamos, dejando el código en un segundo plano y centrándonos en la estructuración y la metodología de desarrollo del proyecto. 
+Hemos sido un equipo muy comprometido con el proyecto, ya que hemos sido muy constantes con las reuniones de seguimiento y las reuniones de trabajo, algo que nos ha permitido evolucionar muy favorablemente a pesar de que la curva de aprendizaje de las herramientas fuera muy pronunciada al comienzo.
+
+Valorando todo lo anterior, creemos que nos mereceríamos una nota en torno a un 7,50 - 8,00.
