@@ -1,2 +1,3 @@
+![opcion22](https://user-images.githubusercontent.com/91477369/147244159-3358ace0-8f88-4e3e-89f8-337ea6794fa5.png)
 
-![Presentación1](https://user-images.githubusercontent.com/91477369/147242900-186d5744-3e08-4dee-983e-80d58f8f8bd7.png)
+
