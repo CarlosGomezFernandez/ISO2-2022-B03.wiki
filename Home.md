@@ -39,3 +39,5 @@ Antes de empezar a desarrollar nada también tomamos 4 supuestos en nuestro proy
 En esta fase desarrollamos toda la parte encarga de testing del proyecto. 
 Para ello, se dividió el proyecto en tres partes. Estas están divididas conforme los encargados de su desarrollo sean dos miembros del grupo, los cuales crearon sus respectivos repositorios donde llevar a cabo sus tareas.
 * [Repositorio Primer Problema](https://github.com/camachojaime5/E1_Trabajo-Teorico-2_ISO-II.git) 
+* [Repositorio Segundo Problema](https://github.com/camachojaime5/E1_Trabajo-Teorico-2_ISO-II.git) 
+* [Repositorio Tercer Problema](https://github.com/CarlosGomezFernandez/B3.ET.02.03-Tercer-Problema.git) 
